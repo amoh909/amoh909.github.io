@@ -161,18 +161,19 @@ function App() {
             <article className="project-card">
               <div>
                 <p className="project-number">04</p>
-                <p className="project-category">MACHINE LEARNING</p>
-                <h3>Healthcare Provider Fraud Detection</h3>
+                <p className="project-category">AI ENGINEERING / RAG</p>
+                <h3>Enterprise Knowledge Copilot</h3>
                 <p>
-                  End-to-end machine learning system for detecting potentially
-                  fraudulent healthcare providers from Medicare claims data.
+                  FastAPI-based Retrieval-Augmented Generation system for
+                  answering questions over enterprise documents using semantic
+                  retrieval, grounded LLM responses, and source attribution.
                 </p>
               </div>
 
               <div className="project-footer">
-                <span>Python · Scikit-learn · XGBoost</span>
+                <span>Python · FastAPI · RAG · Sentence Transformers · Docker · Groq</span>
                 <a
-                  href="https://github.com/amoh909/healthcare-provider-fraud-detection"
+                  href="https://github.com/amoh909/enterprise-knowledge-copilot"
                   target="_blank"
                   rel="noreferrer"
                 >
