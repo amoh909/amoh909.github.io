@@ -67,13 +67,14 @@ a {
 }
 
 .hero-photo {
-  width: 300px;
-  height: 300px;
+  display: block;
+  width: 280px;
+  max-width: 100%;
+  height: 350px;
+  flex-shrink: 0;
   object-fit: cover;
   object-position: center 35%;
-  border-radius: 50%;
-  flex-shrink: 0;
-  transform: translateY(-20px);
+  border-radius: 16px;
 }
 
 .hero-label {
@@ -429,7 +430,7 @@ a {
   }
 
   .hero {
-    flex-direction: column-reverse;
+    flex-direction: column;
     align-items: flex-start;
     gap: 40px;
     padding: 55px 24px 100px;
@@ -437,9 +438,6 @@ a {
 
   .hero-photo {
     align-self: center;
-    width: 180px;
-    height: 180px;
-    object-position: center 35%;
   }
 
   .hero-description {

@@ -27,14 +27,12 @@ function App() {
       <main>
         <section className="hero">
           <div className="hero-content">
-            <p className="hero-label">SOFTWARE & AI ENGINEER</p>
+            <p className="hero-label">SOFTWARE DEVELOPER</p>
 
             <h1>Ali Mohsen</h1>
 
             <p className="hero-description">
-              Computer Science graduate focused on software engineering, machine
-              learning, and high-performance computing. Building systems with
-              Python, C++, CUDA, and modern web technologies.
+              Software Developer, American University of Beirut Graduate, Interested in Mathematics, Theoretical CS, HPC, and AI Systems.
             </p>
 
             <div className="hero-actions">
@@ -77,7 +75,13 @@ function App() {
               </a>
             </div>
           </div>
-          <img className="hero-photo" src="/prof_pic.jpg" alt="Ali Mohsen" />
+          <img
+            className="hero-photo"
+            src="/prof_pic.jpeg"
+            alt="Ali Mohsen at graduation"
+            width="280"
+            height="350"
+          />
         </section>
 
         <section id="projects" className="section">
@@ -194,32 +198,43 @@ function App() {
             <article className="experience-item">
               <div className="experience-header">
                 <div>
-                  <h3>Software Engineering Intern</h3>
+                  <h3>Software Developer</h3>
                   <p className="experience-company">Quantum Trading Company</p>
                 </div>
 
-                <span className="experience-date">Aug 2026 - Present</span>
+                <span className="experience-date">Oct 2026 - Present</span>
               </div>
 
               <ul
                 className="experience-description"
                 style={{ listStyleType: "disc", paddingLeft: "1.5rem" }}
               >
-                <li>
-                  Developing custom Odoo modules in Python to automate the
-                  ingestion of supplier product data into inventory records for
-                  publication on the company's website.
-                </li>
-                <li>
-                  Implementing data extraction, transformation, validation, and
-                  database integration using Python, PostgreSQL, and XML within
-                  Odoo.
-                </li>
-                <li>
-                  Developing and debugging backend workflows and automation
-                  while using AI-assisted development tools to accelerate
-                  implementation and problem solving.
-                </li>
+              </ul>
+
+              <div className="experience-tech">
+                <span>Python</span>
+                <span>PostgreSQL</span>
+                <span>Odoo</span>
+                <span>XML</span>
+                <span>Git</span>
+              </div>
+            </article>
+
+
+            <article className="experience-item">
+              <div className="experience-header">
+                <div>
+                  <h3>Software Development Intern</h3>
+                  <p className="experience-company">Quantum Trading Company</p>
+                </div>
+
+                <span className="experience-date">Aug 2026 - Sep 2026</span>
+              </div>
+
+              <ul
+                className="experience-description"
+                style={{ listStyleType: "disc", paddingLeft: "1.5rem" }}
+              >
               </ul>
 
               <div className="experience-tech">
@@ -246,18 +261,6 @@ function App() {
                 className="experience-description"
                 style={{ listStyleType: "disc", paddingLeft: "1.5rem" }}
               >
-                <li>
-                  Developed and customized React components and responsive web
-                  interfaces as part of hands-on frontend development projects.
-                </li>
-                <li>
-                  Worked with TypeScript, Tailwind CSS, MUI, and shadcn to build
-                  and style reusable UI components.
-                </li>
-                <li>
-                  Gained practical experience applying modern frontend
-                  development practices in a professional environment.
-                </li>
               </ul>
 
               <div className="experience-tech">
@@ -315,15 +318,31 @@ function App() {
           <div className="skills-list">
             <div className="skill-group">
               <h3>Languages</h3>
-              <p>Python · C++ · C · Java · JavaScript · TypeScript · SQL</p>
+              <p>
+                Python · Java · C++ · C · JavaScript · TypeScript · SQL · HTML ·
+                CSS · XML
+              </p>
             </div>
 
             <div className="skill-group">
               <h3>Frameworks & Libraries</h3>
               <p>
-                React · Node.js · Spring Boot · Django · PyTorch · TensorFlow ·
-                Scikit-learn
+                Django · Node.js · Spring Boot · FastAPI · React · Tailwind CSS · PyTorch · TensorFlow ·
+                Scikit-learn 
               </p>
+            </div>
+
+            <div className="skill-group">
+              <h3>AI & ML</h3>
+              <p>
+                RAG · Transformers · Deep Learning · CNNs · Image Segmentation ·
+                XGBoost
+              </p>
+            </div>
+
+            <div className="skill-group">
+              <h3>Databases</h3>
+              <p>PostgreSQL · SQLite</p>
             </div>
 
             <div className="skill-group">
@@ -333,7 +352,12 @@ function App() {
 
             <div className="skill-group">
               <h3>Tools & Cloud</h3>
-              <p>Git · GitHub · AWS · Docker</p>
+              <p>Git · GitHub · AWS · Docker · Odoo · Odoo.sh · REST APIs</p>
+            </div>
+
+            <div className="skill-group">
+              <h3>Spoken Languages</h3>
+              <p>English · Arabic (Native)</p>
             </div>
           </div>
         </section>
@@ -351,23 +375,16 @@ function App() {
               science, I'm particularly drawn to algorithms, complexity theory,
               theory of computation, and GPU computing. I'm also deeply
               interested in mathematics, especially abstract algebra and number
-              theory. I particularly enjoyed working with CUDA and exploring the
-              challenges of making computations more efficient.
+              theory. 
             </p>
 
             <p>
-              Outside of computer science and mathematics, I'm very interested
-              in history and Arabic, and I enjoy reading about sociology,
-              philosophy, and political philosophy. I'm usually reading or
-              learning about something new, often completely unrelated to what
-              I'm working on.
+              I'm an individual with a wide range of interests. Outside of computer science and mathematics, I'm very interested
+              in history, Arabic Language, and literature in general. 
             </p>
 
             <p>
-              In my free time, I enjoy solving puzzles, reading/writing Arabic
-              poetry, and exploring Arabic textual scholarship and book editing
-              "التحقيق". I've also recently developed a strong interest in MMA
-              and hope to try it myself soon.
+              I like working out, doing jigsaw puzzles, collecting books (I currently have ~1000 physical books, database coming out soon), and exploring new stuff (Basically anything—the last thing I was exploring, as of writing this, was the geographic and administrative subdivisions of the United Kingdom).
             </p>
           </div>
         </section>
@@ -380,7 +397,7 @@ function App() {
 
           <div className="contact-content">
             <p>
-              I'm currently open to software engineering and research
+              I'm currently open to software/AI engineering and research
               opportunities, as well as interesting projects. If you'd like to
               get in touch about an opportunity, a project, research, or
               anything else, you can reach me through the links below.
