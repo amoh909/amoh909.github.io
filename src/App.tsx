@@ -384,7 +384,10 @@ function App() {
             </p>
 
             <p>
-              I like working out, doing jigsaw puzzles, collecting books (I currently have ~1000 physical books, database coming out soon), and exploring new stuff (Basically anything—the last thing I was exploring, as of writing this, was the geographic and administrative subdivisions of the United Kingdom).
+              I'm especially drawn to Arabic music theory and the study of
+              maqamat, and I love the sound of the qanun. I also enjoy working
+              out, solving jigsaw puzzles, and collecting books. My personal
+              library has grown to around 1,000 physical books.
             </p>
           </div>
         </section>
