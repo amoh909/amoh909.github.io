@@ -384,10 +384,7 @@ function App() {
             </p>
 
             <p>
-              I'm especially drawn to Arabic music theory and the study of
-              maqamat, and I love the sound of the qanun. I also enjoy working
-              out, solving jigsaw puzzles, and collecting books. My personal
-              library has grown to around 1,000 physical books.
+              Also, I enjoy exploring music theory, particularly Arabic music and the maqamat, with a special appreciation for the qanun. I also enjoy working out, solving jigsaw puzzles, and collecting books, with a personal library of around 1,000 physical volumes.
             </p>
           </div>
         </section>
